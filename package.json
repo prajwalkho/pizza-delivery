@@ -1,0 +1,12 @@
+{
+  "name": "pizzaria-ordering-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack custom pizza ordering and inventory management app",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
